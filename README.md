@@ -28,7 +28,7 @@
 Для текущей конфигурации Acer команда сервера:
 
 ```cmd
-cd /d "C:\Users\"Пользаватель Windows"\Documents\Telegram bot\lama"
+cd /d "C:\Users\"Пользаватель_Windows"\Documents\Telegram bot\lama"
 llama-server.exe -m "ПОЛНЫЙ_ПУТЬ_К_АРХИВУ\BlatmetroSecretary_TestBot\models\qwen2.5-0.5b-instruct-q4_k_m.gguf" --host 127.0.0.1 --port 9931 -c 2048 -t 2
 ```
 
