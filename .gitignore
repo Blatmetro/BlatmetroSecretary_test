@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+data/*.sqlite3-journal
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+# Локальные базы данных пользователей
+data/*.sqlite3
+# SQLite databases
+data/*.sqlite3.env.backup
+
+.env.backup
+
+.env.backup
